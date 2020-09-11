@@ -12,6 +12,7 @@ We welcome any and all feedback you may have and are excited to share this with 
 Thank you for your consideration and looking forward to a response,
 Michael Norce and Team Ouroboros
 
+--------------------------------------------------------------------------------------------
 
 From: Brett Frischmann 
 Date: Sep 2, 2020, 3:27 PM 
@@ -21,6 +22,8 @@ CC: Steven Coutts, Connor Farrell
 
 
 Excellent! I am glad you’re doing this and would like to learn more about it. I have written on the topic in my book, Re-Engineering Humanity, and I am happy to talk with you about that if you wish.  How far along are you? What is your timeframe for this project? Have you researched other similar projects? I recall hearing about another one like this.
+
+--------------------------------------------------------------------------------------------
 
 From: Brett Frischmann 
 Date: Thu, Sep 3, 2020 at 9:29 AM
@@ -32,6 +35,7 @@ I think there is a crowd-sourced TOS / EULA version, perhaps more a website than
  
 As far as what to include, you’ll want to break down the various sets of terms into categories; you’ll want to have baseline patterns for those terms that are more or less standardized across most sites, and then detect deviations from those baselines as yellow/red flags worthy of attention; you’ll want to differentiate substantive terms that are or at least plausibly could be negotiable, rejected, or just the basis for complaint or shaming via publicity versus those that are and should be OK; you’ll want to identify sources of ambiguity, confusion, loopholes, wiggle room engineered into the contract by the drafter… You’ll want to identify the extent to which the agreement involves third-parties, whether those third-parties are actually identified (or just ambiguously referenced), and whether third-party contracts or what I call side-agreements are accessible.
 
+--------------------------------------------------------------------------------------------
 
 From: Michael Norce 
 Sent: Wednesday, September 2, 2020 3:53 PM
