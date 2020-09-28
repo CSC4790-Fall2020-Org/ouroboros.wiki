@@ -1,1 +1,4 @@
+### Version 2
+
+### Version 1
 The goal of our project is to inform people what exactly is being taken from them by large companies when they agree to their terms of service. Instead of reading the entirety of the terms, most people chose to simply accept them. What they do not realize is they are agreeing to the company taking specific notes on whatever they’re browsing or viewing and selling that information to other parties. Our application is a browser plug-in that combs through the terms of service of frequently used services, whether its social media such as Facebook, Twitter, and TikTok or video sites such as Twitch and YouTube to name a few of numerous examples, and compiles everything being tracked by these providers on the user. Data collected by the plug-in on data collected by the companies will be organized and displayed in way so that users will know exactly what companies are collecting on them and any family members in their group.
