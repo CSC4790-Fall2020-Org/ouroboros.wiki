@@ -1,1 +1,1 @@
-![](file:///C:/Users/scout/Downloads/Ouroboros%20Design%20Diagram.png)
+![Ouroboros Design Diagram](https://user-images.githubusercontent.com/57076687/95029702-1b5f3a80-0678-11eb-90c9-b34ac4528045.png)
