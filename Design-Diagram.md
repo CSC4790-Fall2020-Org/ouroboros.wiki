@@ -1,0 +1,1 @@
+![](file:///C:/Users/scout/Downloads/Ouroboros%20Design%20Diagram.png)
