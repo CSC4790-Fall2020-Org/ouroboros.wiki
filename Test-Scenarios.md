@@ -1,0 +1,1 @@
+It is actually quite hard to really define test scenarios as we are just working with Terms of Service and Privacy Policy webpages. Our plugin works on all of these pages providing they do not have any kind of special formatting such as Facebook's pages and if they are in pop-up dialogue boxes. This is something we plan to work towards solving for Release 4.
