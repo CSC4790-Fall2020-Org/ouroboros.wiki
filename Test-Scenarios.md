@@ -1,1 +1,3 @@
-It is actually quite hard to really define test scenarios as we are just working with Terms of Service and Privacy Policy webpages. Our plugin works on all of these pages providing they do not have any kind of special formatting such as Facebook's pages and if they are in pop-up dialogue boxes. This is something we plan to work towards solving for Release 4.
+Below are our test scenarios for making sure Ouroboros works where and when we wanted it to. We tested it on Terms of Service and Privacy Policy pages as well as pages that are not either of those. A few notes have been put in our test scenarios table as well as, though we did have some "failed" tests, some of the side effects were actually beneficial.
+
+![Ouroboros Test Scenarios](https://user-images.githubusercontent.com/57076687/99828437-f12ee280-2b28-11eb-9aff-100c317ba890.jpg)
